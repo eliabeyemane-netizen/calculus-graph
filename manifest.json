@@ -1,0 +1,9 @@
+{
+  "id": "calculus-graph",
+  "name": "Calculus Graph",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "See your whole vault as glowing 3D calculus shapes. Folders become shapes, notes become dots, links become arcs.",
+  "author": "Silas",
+  "isDesktopOnly": false
+}
